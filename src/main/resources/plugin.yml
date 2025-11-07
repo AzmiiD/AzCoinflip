@@ -1,0 +1,22 @@
+name: AzCoinflip
+version: '1.0-SNAPSHOT'
+main: io.github.AzmiiD.azCoinflip.AzCoinflip
+api-version: '1.21'
+authors: [ Azmii_ ]
+description: Conflip Feature By Azmi
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+commands:
+  coinflip:
+    description: Main coinflip command
+    aliases: [cf, conflip]
+permissions:
+  deluxeconflip.use:
+    description: Allows using coinflip
+    default: true
+  deluxeconflip.admin:
+    description: Allows admin commands
+    default: op
+  deluxeconflip.reload:
+    description: Allows reloading the plugin
+    default: op

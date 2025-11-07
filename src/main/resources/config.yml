@@ -1,0 +1,28 @@
+# DeluxeConflip Configuration
+# Licensed for OreByte
+# Support: https://orebyte.net
+
+
+economy:
+  tax-percent: 5
+  min-bet: 100
+  max-bet: 100000
+  presets: [1000, 10000, 100000]
+
+animation:
+  duration: 5
+  sound: BLOCK_NOTE_BLOCK_BELL
+  particles: FIREWORK_SPARK
+
+database:
+  type: sqlite
+  mysql:
+    host: localhost
+    port: 3306
+    database: coinflip
+    username: root
+    password: password
+
+options:
+  announce-wins: true
+  allow-same-player-bets: false

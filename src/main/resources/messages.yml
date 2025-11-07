@@ -1,0 +1,28 @@
+# DeluxeConflip Messages
+# Use & for color codes
+# Placeholders: %player%, %amount%, %winner%, %loser%
+
+prefix: "&8[&bDeluxeConflip&8]&r "
+no-permission: "&cYou don't have permission!"
+no-money: "&cYou don't have enough money!"
+bet-created: "&aYou created a coinflip for &6$%amount%&a!"
+bet-joined: "&aYou joined &b%player%&a's coinflip!"
+you-won: "&aYou won &6$%amount%&a!"
+you-lost: "&cYou lost &6$%amount%&c!"
+already-in-game: "&cYou already have an active coinflip!"
+game-not-found: "&cThat coinflip doesn't exist!"
+cannot-join-own: "&cYou cannot join your own coinflip!"
+bet-cancelled: "&eYour coinflip has been cancelled."
+min-bet: "&cMinimum bet is &6$%amount%&c!"
+max-bet: "&cMaximum bet is &6$%amount%&c!"
+invalid-amount: "&cPlease enter a valid amount!"
+enter-amount: "&7Type the amount you want to bet in chat. &8(Type 'cancel' to abort)"
+amount-cancelled: "&eBet creation cancelled."
+win-announcement: "&b%winner% &awon &6$%amount% &aagainst &b%loser%&a!"
+reload-success: "&aDeluxeConflip reloaded successfully!"
+stats-header: "&8&m----------&r &bStats for %player% &8&m----------"
+stats-wins: "&7Wins: &a%wins%"
+stats-losses: "&7Losses: &c%losses%"
+stats-ratio: "&7W/L Ratio: &e%ratio%"
+stats-total-won: "&7Total Won: &6$%won%"
+stats-total-lost: "&7Total Lost: &6$%lost%"
